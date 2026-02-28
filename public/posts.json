@@ -1,0 +1,82 @@
+[
+  {
+    "id": 101,
+    "title": "The Rise of AI Assistants",
+    "excerpt": "How conversational AI is changing everyday workflows and decision making across creative and operations teams.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["AI", "Future", "Productivity"],
+    "author": "Akshat Verma",
+    "readTime": "7 min read",
+    "date": "2026-02-22"
+  },
+  {
+    "id": 102,
+    "title": "Ethics in AI Systems",
+    "excerpt": "Bias, transparency, and accountability frameworks for modern AI deployments inside regulated industries.",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Ethics", "Governance"],
+    "author": "Leila Rao",
+    "readTime": "5 min read",
+    "date": "2026-02-18"
+  },
+  {
+    "id": 103,
+    "title": "AI and Healthcare",
+    "excerpt": "From diagnosis support to personalized medicine: what clinical teams need from trustworthy AI.",
+    "image": "https://images.unsplash.com/photo-1504814532849-cff240bbc503?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Healthcare", "Data"],
+    "author": "Dr. Sanaa Idris",
+    "readTime": "9 min read",
+    "date": "2026-02-12"
+  },
+  {
+    "id": 104,
+    "title": "Design Systems for Intelligent Products",
+    "excerpt": "Practical guidance for merging design systems with AI copilots without breaking UX consistency.",
+    "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Design", "Product"],
+    "author": "Jessie Khurana",
+    "readTime": "6 min read",
+    "date": "2026-02-09"
+  },
+  {
+    "id": 105,
+    "title": "Infrastructure for Generative AI at Scale",
+    "excerpt": "Pipelines, observability, and cost-control practices powering resilient generative AI stacks.",
+    "image": "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Engineering", "MLOps"],
+    "author": "Kai Johnson",
+    "readTime": "11 min read",
+    "date": "2026-02-04"
+  },
+  {
+    "id": 106,
+    "title": "Human-in-the-loop Guardrails",
+    "excerpt": "Real stories from teams pairing human review with automated evaluations for higher accuracy.",
+    "image": "https://images.unsplash.com/photo-1478358161113-b0e11994a36b?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Policy", "Trust"],
+    "author": "Maya Flores",
+    "readTime": "8 min read",
+    "date": "2026-01-30"
+  },
+  {
+    "id": 107,
+    "title": "AI + Climate: Modeling for Resilience",
+    "excerpt": "Using foundation models to monitor emissions, predict risk, and build resilient cities.",
+    "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Climate", "Research"],
+    "author": "Noah Choi",
+    "readTime": "10 min read",
+    "date": "2026-01-26"
+  },
+  {
+    "id": 108,
+    "title": "Building AI literacy inside organizations",
+    "excerpt": "Playbooks for enabling every team member to partner with AI responsibly and confidently.",
+    "image": "https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1200&q=80",
+    "tags": ["Culture", "Leadership"],
+    "author": "Priya Mathews",
+    "readTime": "4 min read",
+    "date": "2026-01-18"
+  }
+]
